@@ -1,0 +1,1 @@
+Installing the new program to the raspberry pi to make it compatible with the screen I am running it into; about to start coding. 
